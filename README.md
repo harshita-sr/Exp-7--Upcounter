@@ -81,6 +81,7 @@ The waveform should agree with the state transition table.
 
 ## Expected Result
 
+
 The 4-bit Synchronous Up-Counter was realized using Verilog HDL, with the characteristic behaviour:
 
 count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
@@ -88,6 +89,8 @@ count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
 
 ## Output
+![Uploading image.png…]()
+
 
 
 
